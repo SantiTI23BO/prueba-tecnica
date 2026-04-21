@@ -22,3 +22,6 @@ Aplicación web para gestionar tareas usando JavaScript puro.
 3. Usa:
    - ✔ para completar
    - ✖ para eliminar
+   
+
+   ## Holaaa
